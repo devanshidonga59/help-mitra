@@ -1,0 +1,10 @@
+1. App Name – Decided to name the app helpMitra.
+
+
+2. Project Setup – Created the Android Studio project with basic folders.
+
+
+3. Login Page – Built the login screen with email, password, and login button.
+
+
+4. Future Features – Planned main features: service categories, provider list, booking system.
